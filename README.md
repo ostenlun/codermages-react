@@ -7,6 +7,6 @@
 - Next.js
 - Tailwind CSS
 
-### 📄 License
+### License
 
 MIT License
